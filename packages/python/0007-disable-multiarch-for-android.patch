@@ -7,5 +7,7 @@
 +  Linux-android) :
 +    MULTIARCH="" ;; #(
    Darwin*) :
-     MULTIARCH="" ;; #(
+-    MULTIARCH="" ;; #(
++    MULTIARCH="i686" :: #(
    FreeBSD*) :
+
